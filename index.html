@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05060f" />
+
+  <title>SEO Agent — Your AI SEO Agent. Rank Higher. Grow Faster.</title>
+  <meta name="description" content="SEO Agent is an AI SEO platform that audits websites, discovers keywords, optimizes content, monitors technical SEO and tracks search performance — automatically." />
+  <meta name="author" content="SEO Agent" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://seoagent.example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SEO Agent" />
+  <meta property="og:title" content="SEO Agent — Your AI SEO Agent. Rank Higher. Grow Faster." />
+  <meta property="og:description" content="Automate your SEO strategy with intelligent AI agents that analyze websites, discover keywords, optimize content and help your business dominate search results." />
+  <meta property="og:url" content="https://seoagent.example.com/" />
+  <meta property="og:image" content="https://seoagent.example.com/assets/images/og-image.png" />
+  <meta property="og:image:alt" content="SEO Agent AI SEO dashboard preview" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SEO Agent — Your AI SEO Agent" />
+  <meta name="twitter:description" content="Automate your SEO strategy with intelligent AI agents that analyze websites, discover keywords and optimize content." />
+  <meta name="twitter:image" content="https://seoagent.example.com/assets/images/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Cursor glow (desktop only) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Ambient background -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb--purple" data-parallax="0.12"></div>
+    <div class="orb orb--blue" data-parallax="-0.08"></div>
+    <div class="orb orb--cyan" data-parallax="0.06"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <!-- ============================= NAVBAR ============================= -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" id="siteNav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home" aria-label="SEO Agent home">
+        <span class="brand-mark"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+        <span class="brand-text">SEO<span class="brand-accent">Agent</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto nav-links">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#solutions">Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#pricing" class="btn btn-ghost">Login</a>
+          <a href="#cta" class="btn btn-grad btn-sm" data-loading="true">
+            <span class="btn-label">Get Started Free</span>
+            <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero section-pad" id="home">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="hero-copy">
+              <span class="pill" data-reveal="up">
+                <span class="pill-dot"></span>
+                AI Agents now live — v3.0
+              </span>
+
+              <h1 class="hero-title" data-reveal="up" data-delay="80">
+                Your AI SEO Agent.<br />
+                <span class="grad-text">Rank Higher. Grow Faster.</span>
+              </h1>
+
+              <p class="hero-sub" data-reveal="up" data-delay="160">
+                Automate your SEO strategy with intelligent AI agents that analyze websites,
+                discover keywords, optimize content, and help your business dominate search results.
+              </p>
+
+              <div class="hero-actions" data-reveal="up" data-delay="240">
+                <a href="#dashboard" class="btn btn-grad btn-lg" data-loading="true">
+                  <span class="btn-label">Start Free SEO Audit</span>
+                  <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+                </a>
+                <a href="#features" class="btn btn-outline-grad btn-lg">
+                  <span class="btn-label">Explore Features</span>
+                  <i class="bi bi-play-circle" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <ul class="hero-meta" data-reveal="up" data-delay="320">
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> No credit card required</li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Setup in 2 minutes</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual" data-reveal="zoom" data-delay="200">
+              <div class="hero-glow" aria-hidden="true"></div>
+
+              <!-- Main dashboard mockup -->
+              <div class="glass dash-hero" data-tilt>
+                <div class="dash-hero__bar">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--amber"></span>
+                  <span class="dot dot--green"></span>
+                  <span class="url-pill"><i class="bi bi-lock-fill" aria-hidden="true"></i> app.seoagent.ai/overview</span>
+                  <span class="live-badge"><span class="live-dot"></span> Live</span>
+                </div>
+
+                <div class="dash-hero__body">
+                  <div class="dash-hero__score">
+                    <div class="ring-wrap">
+                      <svg class="ring" viewBox="0 0 140 140" role="img" aria-label="Overall SEO score 94 out of 100">
+                        <defs>
+                          <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#8b5cf6" />
+                            <stop offset="50%" stop-color="#3b82f6" />
+                            <stop offset="100%" stop-color="#22d3ee" />
+                          </linearGradient>
+                        </defs>
+                        <circle class="ring__track" cx="70" cy="70" r="54" />
+                        <circle class="ring__value" cx="70" cy="70" r="54" style="--dash:339.29; --score:94;" />
+                      </svg>
+                      <div class="ring-label">
+                        <span class="ring-num" data-count="94" data-suffix="">0</span>
+                        <span class="ring-cap">SEO Score</span>
+                      </div>
+                    </div>
+                    <span class="trend trend--up"><i class="bi bi-arrow-up-right" aria-hidden="true"></i> 12.4%</span>
+                  </div>
+
+                  <div class="dash-hero__chart">
+                    <div class="chart-head">
+                      <span>Organic Traffic</span>
+                      <span class="chart-value"><span data-count="48210" data-sep="true">0</span> <em>visits</em></span>
+                    </div>
+                    <svg class="spark" viewBox="0 0 400 140" preserveAspectRatio="none" role="img" aria-label="Organic traffic trending upward">
+                      <defs>
+                        <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45" />
+                          <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+                        </linearGradient>
+                        <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                          <stop offset="0%" stop-color="#8b5cf6" />
+                          <stop offset="60%" stop-color="#3b82f6" />
+                          <stop offset="100%" stop-color="#22d3ee" />
+                        </linearGradient>
+                      </defs>
+                      <path class="spark__area" d="M0,112 L40,96 L80,104 L120,78 L160,88 L200,58 L240,68 L280,42 L320,50 L360,26 L400,16 L400,140 L0,140 Z" fill="url(#areaGrad)" />
+                      <path class="spark__line" d="M0,112 L40,96 L80,104 L120,78 L160,88 L200,58 L240,68 L280,42 L320,50 L360,26 L400,16" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="dash-hero__kws">
+                  <div class="kw-card">
+                    <span class="kw-term">ai seo tools</span>
+                    <span class="kw-pos"><i class="bi bi-arrow-up" aria-hidden="true"></i> #3</span>
+                    <span class="kw-bar"><i style="--w:88%"></i></span>
+                  </div>
+                  <div class="kw-card">
+                    <span class="kw-term">seo automation</span>
+                    <span class="kw-pos"><i class="bi bi-arrow-up" aria-hidden="true"></i> #7</span>
+                    <span class="kw-bar"><i style="--w:72%"></i></span>
+                  </div>
+                  <div class="kw-card">
+                    <span class="kw-term">keyword research ai</span>
+                    <span class="kw-pos"><i class="bi bi-arrow-up" aria-hidden="true"></i> #12</span>
+                    <span class="kw-bar"><i style="--w:54%"></i></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating cards -->
+              <div class="float-card float-card--ai glass">
+                <span class="ai-orb"><i class="bi bi-stars" aria-hidden="true"></i></span>
+                <div>
+                  <strong>AI analyzing…</strong>
+                  <span class="float-sub">1,284 pages scanned</span>
+                </div>
+                <span class="pulse-ring" aria-hidden="true"></span>
+              </div>
+
+              <div class="float-card float-card--rank glass">
+                <i class="bi bi-trophy-fill fc-icon" aria-hidden="true"></i>
+                <div>
+                  <strong>+38 keywords</strong>
+                  <span class="float-sub">Top 10 this week</span>
+                </div>
+              </div>
+
+              <div class="float-card float-card--health glass">
+                <i class="bi bi-shield-check fc-icon fc-icon--cyan" aria-hidden="true"></i>
+                <div>
+                  <strong>Site Health 98%</strong>
+                  <span class="float-sub">0 critical issues</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= STATS ============================= -->
+    <section class="stats section-pad-sm" aria-label="Platform statistics">
+      <div class="container">
+        <div class="stats-grid" data-reveal="up">
+          <div class="stat">
+            <span class="stat-num"><span data-count="10" data-suffix="K+">0</span></span>
+            <span class="stat-label">Websites Analyzed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="500" data-suffix="K+">0</span></span>
+            <span class="stat-label">Keywords Tracked</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="95" data-suffix="%">0</span></span>
+            <span class="stat-label">SEO Task Automation</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="24" data-suffix="/7">0</span></span>
+            <span class="stat-label">AI Monitoring</span>
+          </div>
+        </div>
+        <p class="disclaimer text-center">Illustrative marketing figures for demonstration purposes.</p>
+      </div>
+    </section>
+
+    <!-- ============================= PROBLEM / SOLUTION ============================= -->
+    <section class="section-pad" id="solutions">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">The Shift</span>
+          <h2 class="section-title">SEO Is Complex. <span class="grad-text">Your AI Agent Makes It Simple.</span></h2>
+          <p class="section-sub">Stop stitching together a dozen tools and spreadsheets. Let autonomous agents do the heavy lifting.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch compare-row">
+          <div class="col-lg-5" data-reveal="left">
+            <div class="compare-card compare-card--old">
+              <div class="compare-head">
+                <span class="compare-icon"><i class="bi bi-hourglass-split" aria-hidden="true"></i></span>
+                <h3>Manual SEO</h3>
+              </div>
+              <ul class="compare-list">
+                <li><i class="bi bi-x-lg" aria-hidden="true"></i> Hours spent in spreadsheets</li>
+                <li><i class="bi bi-x-lg" aria-hidden="true"></i> Guesswork keyword selection</li>
+                <li><i class="bi bi-x-lg" aria-hidden="true"></i> Technical issues found too late</li>
+                <li><i class="bi bi-x-lg" aria-hidden="true"></i> Reports assembled by hand</li>
+                <li><i class="bi bi-x-lg" aria-hidden="true"></i> No clear prioritisation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 d-flex align-items-center justify-content-center" data-reveal="zoom" data-delay="120">
+            <div class="compare-bridge" aria-hidden="true">
+              <span class="bridge-line"></span>
+              <span class="bridge-node"><i class="bi bi-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-reveal="right">
+            <div class="compare-card compare-card--new">
+              <div class="compare-head">
+                <span class="compare-icon compare-icon--grad"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+                <h3>AI-Powered SEO</h3>
+              </div>
+              <ul class="compare-list">
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Autonomous audits on a schedule</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Intent-mapped keyword clusters</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Real-time technical monitoring</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Reports generated automatically</li>
+                <li><i class="bi bi-check-lg" aria-hidden="true"></i> Prioritised, actionable next steps</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section-pad" id="features">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">Core Features</span>
+          <h2 class="section-title">Everything an SEO team does — <span class="grad-text">automated.</span></h2>
+          <p class="section-sub">Nine specialised capabilities, orchestrated by a single AI agent that never sleeps.</p>
+        </div>
+
+        <div class="row g-4 feature-grid">
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="0">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-search" aria-hidden="true"></i></span>
+              <h3>AI Website Audit</h3>
+              <p>Deep-crawl every page to surface broken links, thin content, duplicate metadata and crawl-budget waste.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="80">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-key" aria-hidden="true"></i></span>
+              <h3>Smart Keyword Research</h3>
+              <p>Discover high-intent keywords clustered by topic, difficulty and realistic ranking opportunity.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="160">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+              <h3>AI Content Generation</h3>
+              <p>Draft briefs, outlines and full articles optimised for search intent and your brand voice.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="0">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-sliders2" aria-hidden="true"></i></span>
+              <h3>On-Page SEO Optimization</h3>
+              <p>Automatic title, meta, heading and internal-link recommendations with impact scoring.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="80">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-activity" aria-hidden="true"></i></span>
+              <h3>Technical SEO Monitoring</h3>
+              <p>Continuous checks on Core Web Vitals, indexability, schema and mobile rendering.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="160">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-binoculars" aria-hidden="true"></i></span>
+              <h3>Competitor Analysis</h3>
+              <p>Benchmark rankings, content gaps and backlink profiles against the sites outranking you.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="0">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+              <h3>Backlink Analysis</h3>
+              <p>Monitor referring domains, spot toxic links and identify the fastest link-building wins.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="80">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-google" aria-hidden="true"></i></span>
+              <h3>Google Search Performance</h3>
+              <p>Blend Search Console impressions, clicks and CTR into one clean performance view.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="160">
+            <article class="feature-card glass">
+              <span class="feature-icon"><i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i></span>
+              <h3>Automated SEO Reporting</h3>
+              <p>White-label reports delivered on your schedule to clients or stakeholders.</p>
+              <span class="feature-link">Learn more <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= DASHBOARD PREVIEW ============================= -->
+    <section class="section-pad" id="dashboard">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">Product Tour</span>
+          <h2 class="section-title">One dashboard. <span class="grad-text">Total search clarity.</span></h2>
+          <p class="section-sub">Every metric, issue and recommendation in a single, beautifully organised workspace.</p>
+        </div>
+
+        <div class="browser glass" data-reveal="zoom" data-delay="120">
+          <div class="browser__chrome">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--amber"></span>
+            <span class="dot dot--green"></span>
+            <span class="url-pill"><i class="bi bi-lock-fill" aria-hidden="true"></i> app.seoagent.ai/dashboard</span>
+          </div>
+
+          <div class="browser__body">
+            <!-- Sidebar -->
+            <aside class="dash-side" aria-label="Dashboard navigation (illustrative)">
+              <div class="dash-side__brand"><span class="brand-mark brand-mark--sm"><i class="bi bi-graph-up-arrow"></i></span> SEOAgent</div>
+              <ul class="dash-side__list">
+                <li class="is-active"><i class="bi bi-grid-1x2"></i> Overview</li>
+                <li><i class="bi bi-search"></i> Audits</li>
+                <li><i class="bi bi-key"></i> Keywords</li>
+                <li><i class="bi bi-pencil-square"></i> Content</li>
+                <li><i class="bi bi-activity"></i> Technical</li>
+                <li><i class="bi bi-file-earmark-bar-graph"></i> Reports</li>
+              </ul>
+            </aside>
+
+            <!-- Main -->
+            <div class="dash-main">
+              <div class="dash-top">
+                <div>
+                  <h3 class="dash-title">Overview</h3>
+                  <p class="dash-sub">acme-store.com · updated 2 min ago</p>
+                </div>
+                <span class="live-badge"><span class="live-dot"></span> AI running</span>
+              </div>
+
+              <div class="dash-kpis">
+                <div class="kpi glass">
+                  <span class="kpi-label">SEO Score</span>
+                  <span class="kpi-value"><span data-count="94">0</span><em>/100</em></span>
+                  <span class="kpi-delta up"><i class="bi bi-arrow-up-right"></i> 12.4%</span>
+                </div>
+                <div class="kpi glass">
+                  <span class="kpi-label">Organic Traffic</span>
+                  <span class="kpi-value"><span data-count="48210" data-sep="true">0</span></span>
+                  <span class="kpi-delta up"><i class="bi bi-arrow-up-right"></i> 8.1%</span>
+                </div>
+                <div class="kpi glass">
+                  <span class="kpi-label">Top 10 Keywords</span>
+                  <span class="kpi-value"><span data-count="1284" data-sep="true">0</span></span>
+                  <span class="kpi-delta up"><i class="bi bi-arrow-up-right"></i> 38</span>
+                </div>
+                <div class="kpi glass">
+                  <span class="kpi-label">Site Health</span>
+                  <span class="kpi-value"><span data-count="98">0</span><em>%</em></span>
+                  <span class="kpi-delta down"><i class="bi bi-arrow-down-right"></i> 3 issues</span>
+                </div>
+              </div>
+
+              <div class="dash-row">
+                <div class="dash-panel glass dash-panel--chart">
+                  <div class="panel-head">
+                    <h4>Organic Traffic</h4>
+                    <span class="panel-tag">Last 90 days</span>
+                  </div>
+                  <div class="bars" role="img" aria-label="Illustrative organic traffic bar chart">
+                    <span class="bar" style="--h:34%"></span>
+                    <span class="bar" style="--h:46%"></span>
+                    <span class="bar" style="--h:40%"></span>
+                    <span class="bar" style="--h:58%"></span>
+                    <span class="bar" style="--h:52%"></span>
+                    <span class="bar" style="--h:68%"></span>
+                    <span class="bar" style="--h:62%"></span>
+                    <span class="bar" style="--h:78%"></span>
+                    <span class="bar" style="--h:72%"></span>
+                    <span class="bar" style="--h:88%"></span>
+                    <span class="bar" style="--h:82%"></span>
+                    <span class="bar bar--hot" style="--h:96%"></span>
+                  </div>
+                  <div class="bars-axis"><span>Sep</span><span>Oct</span><span>Nov</span></div>
+                </div>
+
+                <div class="dash-panel glass">
+                  <div class="panel-head">
+                    <h4>Website Health</h4>
+                  </div>
+                  <ul class="health-list">
+                    <li>
+                      <span>Indexability</span>
+                      <span class="health-bar"><i style="--w:97%"></i></span>
+                      <b>97%</b>
+                    </li>
+                    <li>
+                      <span>Core Web Vitals</span>
+                      <span class="health-bar"><i style="--w:91%"></i></span>
+                      <b>91%</b>
+                    </li>
+                    <li>
+                      <span>Mobile Usability</span>
+                      <span class="health-bar"><i style="--w:99%"></i></span>
+                      <b>99%</b>
+                    </li>
+                    <li>
+                      <span>Structured Data</span>
+                      <span class="health-bar"><i style="--w:84%"></i></span>
+                      <b>84%</b>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="dash-row">
+                <div class="dash-panel glass">
+                  <div class="panel-head">
+                    <h4>Keyword Rankings</h4>
+                    <span class="panel-tag">Top movers</span>
+                  </div>
+                  <ul class="rank-list">
+                    <li><span class="rank-kw">ai seo tools</span><span class="rank-pos">#3</span><span class="rank-delta up">▲ 4</span></li>
+                    <li><span class="rank-kw">seo automation</span><span class="rank-pos">#7</span><span class="rank-delta up">▲ 2</span></li>
+                    <li><span class="rank-kw">keyword research ai</span><span class="rank-pos">#12</span><span class="rank-delta up">▲ 9</span></li>
+                    <li><span class="rank-kw">technical seo audit</span><span class="rank-pos">#18</span><span class="rank-delta down">▼ 1</span></li>
+                  </ul>
+                </div>
+
+                <div class="dash-panel glass">
+                  <div class="panel-head">
+                    <h4>AI Recommendations</h4>
+                    <span class="panel-tag panel-tag--ai"><i class="bi bi-stars"></i> 3 new</span>
+                  </div>
+                  <ul class="rec-list">
+                    <li><i class="bi bi-lightning-charge-fill"></i> Compress 14 hero images to cut LCP by 0.8s</li>
+                    <li><i class="bi bi-lightning-charge-fill"></i> Add internal links to 6 orphaned blog posts</li>
+                    <li><i class="bi bi-lightning-charge-fill"></i> Rewrite 9 meta descriptions below 120 chars</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="dash-panel glass">
+                <div class="panel-head">
+                  <h4>Recent Activity</h4>
+                </div>
+                <ul class="activity-list">
+                  <li><span class="act-dot act-dot--green"></span> Audit Agent completed a full crawl of 1,284 pages <em>2m</em></li>
+                  <li><span class="act-dot act-dot--blue"></span> Keyword Agent added 38 new ranking opportunities <em>18m</em></li>
+                  <li><span class="act-dot act-dot--purple"></span> Content Agent generated 4 optimisation briefs <em>1h</em></li>
+                  <li><span class="act-dot act-dot--cyan"></span> Technical Agent resolved 2 broken canonical tags <em>3h</em></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="disclaimer text-center">All dashboard values are illustrative sample data.</p>
+      </div>
+    </section>
+
+    <!-- ============================= HOW IT WORKS ============================= -->
+    <section class="section-pad" id="how-it-works">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">How It Works</span>
+          <h2 class="section-title">From connection to <span class="grad-text">compounding growth.</span></h2>
+          <p class="section-sub">Four steps. No onboarding calls. No configuration maze.</p>
+        </div>
+
+        <div class="steps">
+          <span class="steps-line" aria-hidden="true"><i></i></span>
+
+          <div class="step" data-reveal="up" data-delay="0">
+            <span class="step-num">01</span>
+            <span class="step-icon"><i class="bi bi-plug" aria-hidden="true"></i></span>
+            <h3>Connect Your Website</h3>
+            <p>Add your domain and link Search Console in a single click. No code required.</p>
+          </div>
+
+          <div class="step" data-reveal="up" data-delay="120">
+            <span class="step-num">02</span>
+            <span class="step-icon"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+            <h3>AI Analyzes Your Website</h3>
+            <p>Agents crawl, index and benchmark your site against competitors in minutes.</p>
+          </div>
+
+          <div class="step" data-reveal="up" data-delay="240">
+            <span class="step-num">03</span>
+            <span class="step-icon"><i class="bi bi-lightbulb" aria-hidden="true"></i></span>
+            <h3>Receive Smart Recommendations</h3>
+            <p>Get a prioritised action list ranked by traffic impact and effort.</p>
+          </div>
+
+          <div class="step" data-reveal="up" data-delay="360">
+            <span class="step-num">04</span>
+            <span class="step-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+            <h3>Improve Your Search Performance</h3>
+            <p>Ship the fixes and watch rankings, traffic and revenue climb.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= AGENT ECOSYSTEM ============================= -->
+    <section class="section-pad" id="agents">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">AI Agent Ecosystem</span>
+          <h2 class="section-title">Six specialists. <span class="grad-text">One brain.</span></h2>
+          <p class="section-sub">Each agent owns a discipline and shares context with the others — so nothing falls through the cracks.</p>
+        </div>
+
+        <div class="ecosystem" data-reveal="zoom">
+          <svg class="eco-lines" viewBox="0 0 600 600" aria-hidden="true">
+            <defs>
+              <linearGradient id="ecoGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.5" />
+              </linearGradient>
+            </defs>
+            <g stroke="url(#ecoGrad)" stroke-width="1.5" fill="none" class="eco-line-group">
+              <line x1="300" y1="300" x2="300" y2="70" />
+              <line x1="300" y1="300" x2="499" y2="185" />
+              <line x1="300" y1="300" x2="499" y2="415" />
+              <line x1="300" y1="300" x2="300" y2="530" />
+              <line x1="300" y1="300" x2="101" y2="415" />
+              <line x1="300" y1="300" x2="101" y2="185" />
+            </g>
+            <circle cx="300" cy="300" r="120" fill="none" stroke="rgba(139,92,246,.18)" stroke-dasharray="4 8" />
+            <circle cx="300" cy="300" r="185" fill="none" stroke="rgba(34,211,238,.12)" stroke-dasharray="4 10" />
+          </svg>
+
+          <div class="eco-core">
+            <span class="eco-core__ring"></span>
+            <i class="bi bi-cpu-fill" aria-hidden="true"></i>
+            <strong>SEO Brain</strong>
+          </div>
+
+          <div class="eco-node" style="--x:50%; --y:11.6%;">
+            <span class="eco-node__dot"><i class="bi bi-search" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Audit Agent</span>
+          </div>
+          <div class="eco-node" style="--x:83.2%; --y:30.8%;">
+            <span class="eco-node__dot"><i class="bi bi-key" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Keyword Agent</span>
+          </div>
+          <div class="eco-node" style="--x:83.2%; --y:69.2%;">
+            <span class="eco-node__dot"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Content Agent</span>
+          </div>
+          <div class="eco-node" style="--x:50%; --y:88.4%;">
+            <span class="eco-node__dot"><i class="bi bi-activity" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Technical Agent</span>
+          </div>
+          <div class="eco-node" style="--x:16.8%; --y:69.2%;">
+            <span class="eco-node__dot"><i class="bi bi-binoculars" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Competitor Agent</span>
+          </div>
+          <div class="eco-node" style="--x:16.8%; --y:30.8%;">
+            <span class="eco-node__dot"><i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i></span>
+            <span class="eco-node__label">Reporting Agent</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= BENEFITS ============================= -->
+    <section class="section-pad" id="benefits">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-reveal="left">
+            <span class="eyebrow">Benefits</span>
+            <h2 class="section-title">Everything You Need to <span class="grad-text">Win in Search.</span></h2>
+            <p class="section-sub mb-4">Built for founders, marketers and agencies who want results without the busywork.</p>
+            <a href="#cta" class="btn btn-grad" data-loading="true">
+              <span class="btn-label">Start Your Free Audit</span>
+              <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-sm-6" data-reveal="right" data-delay="0">
+                <div class="benefit glass">
+                  <i class="bi bi-clock-history" aria-hidden="true"></i>
+                  <h3>Save time on SEO tasks</h3>
+                  <p>Reclaim 20+ hours a month by automating audits and reporting.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-reveal="right" data-delay="80">
+                <div class="benefit glass">
+                  <i class="bi bi-key" aria-hidden="true"></i>
+                  <h3>Discover better keywords</h3>
+                  <p>Find low-competition, high-intent terms your competitors miss.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-reveal="right" data-delay="160">
+                <div class="benefit glass">
+                  <i class="bi bi-tools" aria-hidden="true"></i>
+                  <h3>Identify technical problems</h3>
+                  <p>Catch crawl, index and performance issues before they cost rankings.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-reveal="right" data-delay="240">
+                <div class="benefit glass">
+                  <i class="bi bi-pencil-square" aria-hidden="true"></i>
+                  <h3>Create optimized content</h3>
+                  <p>Generate briefs and drafts aligned with real search intent.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-reveal="right" data-delay="320">
+                <div class="benefit glass">
+                  <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+                  <h3>Monitor search performance</h3>
+                  <p>Track rankings and traffic in one live, unified view.</p>
+                </div>
+              </div>
+              <div class="col-sm-6" data-reveal="right" data-delay="400">
+                <div class="benefit glass">
+                  <i class="bi bi-bullseye" aria-hidden="true"></i>
+                  <h3>Make data-driven decisions</h3>
+                  <p>Prioritise work by measured traffic and revenue impact.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= INTEGRATIONS ============================= -->
+    <section class="section-pad" id="integrations">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">Integrations</span>
+          <h2 class="section-title">Plugs into the tools <span class="grad-text">you already use.</span></h2>
+        </div>
+
+        <div class="row g-3 justify-content-center">
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="0">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-google" aria-hidden="true"></i></span>
+              <span class="int-name">Search Console</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="70">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-bar-chart-fill" aria-hidden="true"></i></span>
+              <span class="int-name">Analytics 4</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="140">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
+              <span class="int-name">PageSpeed</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="210">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-wordpress" aria-hidden="true"></i></span>
+              <span class="int-name">WordPress</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="280">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-bag-check" aria-hidden="true"></i></span>
+              <span class="int-name">Shopify</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2" data-reveal="up" data-delay="350">
+            <div class="integration glass">
+              <span class="int-icon"><i class="bi bi-stars" aria-hidden="true"></i></span>
+              <span class="int-name">OpenAI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PRICING ============================= -->
+    <!--
+      PRICING CONTENT — edit the values below to change plans.
+      Each .price-card holds: name, price, period, description, feature list, CTA.
+    -->
+    <section class="section-pad" id="pricing">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">Pricing</span>
+          <h2 class="section-title">Simple plans. <span class="grad-text">Serious leverage.</span></h2>
+          <p class="section-sub">Start free, upgrade when your traffic does. Cancel anytime.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center pricing-row">
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="0">
+            <article class="price-card glass">
+              <h3 class="price-name">Starter</h3>
+              <p class="price-desc">For solo founders validating a niche.</p>
+              <div class="price-amount"><span class="price-cur">$</span><span class="price-num">19</span><span class="price-period">/month</span></div>
+              <ul class="price-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> 1 Website</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Basic SEO Audit</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Keyword Suggestions</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Monthly Reports</li>
+              </ul>
+              <a href="#cta" class="btn btn-outline-grad w-100" data-loading="true">
+                <span class="btn-label">Choose Starter</span>
+              </a>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="100">
+            <article class="price-card price-card--featured glass">
+              <span class="price-badge">Most Popular</span>
+              <h3 class="price-name">Professional</h3>
+              <p class="price-desc">For growing teams that need an edge.</p>
+              <div class="price-amount"><span class="price-cur">$</span><span class="price-num">49</span><span class="price-period">/month</span></div>
+              <ul class="price-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> 5 Websites</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Advanced SEO Audit</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> AI Content Suggestions</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Competitor Analysis</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Weekly Reports</li>
+              </ul>
+              <a href="#cta" class="btn btn-grad w-100" data-loading="true">
+                <span class="btn-label">Choose Professional</span>
+                <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="200">
+            <article class="price-card glass">
+              <h3 class="price-name">Business</h3>
+              <p class="price-desc">For agencies and multi-site portfolios.</p>
+              <div class="price-amount"><span class="price-cur">$</span><span class="price-num">99</span><span class="price-period">/month</span></div>
+              <ul class="price-features">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> 20 Websites</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Multiple AI Agents</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Advanced Monitoring</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Automated Reports</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Priority Support</li>
+              </ul>
+              <a href="#cta" class="btn btn-outline-grad w-100" data-loading="true">
+                <span class="btn-label">Choose Business</span>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <p class="disclaimer text-center">Sample pricing shown for demonstration purposes.</p>
+      </div>
+    </section>
+
+    <!-- ============================= TESTIMONIALS ============================= -->
+    <section class="section-pad" id="testimonials">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">Testimonials</span>
+          <h2 class="section-title">Loved by teams who <span class="grad-text">ship fast.</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="0">
+            <figure class="testimonial glass">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>“We replaced three tools and a weekly contractor call. The audit agent catches issues before they ever hit rankings.”</blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">AR</span>
+                <span class="who"><strong>Alex Rivera</strong><em>Head of Growth, Northwind</em></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="100">
+            <figure class="testimonial glass">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>“The keyword clusters are genuinely useful — not just a list of 10,000 terms nobody searches for.”</blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">SK</span>
+                <span class="who"><strong>Sarah Kim</strong><em>SEO Lead, Lumen Labs</em></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-reveal="up" data-delay="200">
+            <figure class="testimonial glass">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <blockquote>“Client reporting used to eat my Mondays. Now it's a scheduled email I barely think about.”</blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">MJ</span>
+                <span class="who"><strong>Marcus Jones</strong><em>Founder, Studio Nine</em></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <p class="disclaimer text-center">Demo testimonials — names, avatars and quotes are placeholders.</p>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ ============================= -->
+    <section class="section-pad" id="faq">
+      <div class="container">
+        <div class="section-head text-center" data-reveal="up">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Questions, <span class="grad-text">answered.</span></h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="accordion faq-accordion" id="faqAccordion" data-reveal="up">
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                    What is an AI SEO Agent?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    An AI SEO Agent is an autonomous system that performs the work of an SEO specialist — crawling your site,
+                    researching keywords, auditing technical health and drafting optimisations — then reports back with prioritised actions.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    How does the SEO Agent work?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Connect your domain, and the agents begin crawling and benchmarking your site. They continuously analyse
+                    performance data, surface issues and generate recommendations ranked by expected impact.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    Can it analyze multiple websites?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. Depending on your plan you can manage 1, 5 or 20 websites from a single workspace, each with its own
+                    audit history, keyword set and reporting schedule.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    Does it integrate with Google Search Console?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. Search Console connects via OAuth in one click, bringing impressions, clicks, CTR and average position
+                    into the same dashboard as your audits and keyword tracking.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    Can it generate SEO-friendly content?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    It generates briefs, outlines and full drafts optimised for search intent, semantic coverage and readability.
+                    You always review and publish — the agent never posts on your behalf.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                    Is technical SEO monitoring automatic?
+                  </button>
+                </h3>
+                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. The Technical Agent runs continuous checks on indexability, Core Web Vitals, structured data,
+                    broken links and mobile rendering, alerting you the moment something regresses.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                    Do I need SEO knowledge to use this platform?
+                  </button>
+                </h3>
+                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    No. Every recommendation is written in plain language with an explanation of why it matters and what to do next.
+                    Experienced SEOs still get full depth via advanced filters and raw data exports.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section-pad" id="cta">
+      <div class="container">
+        <div class="cta-panel" data-reveal="zoom">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <h2 class="cta-title">Ready to Make SEO Smarter?</h2>
+          <p class="cta-sub">Let AI handle the complexity of SEO while you focus on growing your business.</p>
+          <div class="cta-actions">
+            <a href="#dashboard" class="btn btn-light-grad btn-lg" data-loading="true">
+              <span class="btn-label">Start Your Free SEO Audit</span>
+              <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+            </a>
+            <a href="#pricing" class="btn btn-outline-light-grad btn-lg">
+              <span class="btn-label">Get Started Today</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="brand" href="#home" aria-label="SEO Agent home">
+            <span class="brand-mark"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span>
+            <span class="brand-text">SEO<span class="brand-accent">Agent</span></span>
+          </a>
+          <p class="footer-desc">
+            An AI SEO platform that audits, researches, optimises and reports — so your team can focus on growth.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="SEO Agent on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="#" aria-label="SEO Agent on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="#" aria-label="SEO Agent on GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <a href="#" aria-label="SEO Agent on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-head">Product</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-head">Features</h4>
+          <ul class="footer-links">
+            <li><a href="#features">AI Website Audit</a></li>
+            <li><a href="#features">Keyword Research</a></li>
+            <li><a href="#features">Content Optimization</a></li>
+            <li><a href="#features">Technical Monitoring</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-head">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#agents">AI Agents</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-head">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <span><i class="bi bi-envelope" aria-hidden="true"></i> hello@seoagent.example.com</span>
+        <span><i class="bi bi-telephone" aria-hidden="true"></i> +1 (555) 010-2030</span>
+        <span><i class="bi bi-geo-alt" aria-hidden="true"></i> 100 Market Street, San Francisco, CA</span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> SEO Agent. All rights reserved.</p>
+        <ul class="footer-legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
